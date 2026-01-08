@@ -85,6 +85,7 @@ chainscope/
 - Debug-enabled Ethereum RPC (Alchemy, Infura with debug, or local geth)
 - Install pnpm (if not installed)
 - npm install -g pnpm
+
 ⸻
 
 #### Clone & Install
