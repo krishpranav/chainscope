@@ -1,0 +1,8 @@
+{
+  "name": "chainscope",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "pnpm --filter api dev"
+  }
+}
